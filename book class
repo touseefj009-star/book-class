@@ -1,0 +1,41 @@
+import java.util.Scanner;
+
+class Book {
+    int bookId;
+    int pages;
+    double price;
+
+    void get() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Book ID: ");
+        bookId = sc.nextInt();
+        System.out.print("Enter Pages: ");
+        pages = sc.nextInt();
+        System.out.print("Enter Price: ");
+        price = sc.nextDouble();
+    }
+
+    void show() {
+        System.out.println("\nBook ID: " + bookId);
+        System.out.println("Pages: " + pages);
+        System.out.println("Price: Rs. " + price);
+    }
+
+    void set(int id, int pg, double pr) {
+        bookId = id;
+        pages = pg;
+        price = pr;
+    }
+
+    double getPrice() {
+        return price;
+    }
+}
+
+public class BookTest {
+    public static void main(String[] args) {
+        Book b1 = new Book();
+        b1.get();
+        b1.show();
+    }
+}
